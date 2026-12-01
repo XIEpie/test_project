@@ -1,0 +1,59 @@
+# ===== 构建产物（CMake / GCC）=====
+build/
+cmake-build-*/
+out/
+*.o
+*.d
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.lst
+*.crf
+*.dep
+*.htm
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# ===== Keil MDK =====
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+*.axf
+*.iex
+*.lnp
+*.sct
+*.build_log.htm
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+
+# ===== STM32CubeIDE / Eclipse =====
+Debug/
+Release/
+.settings/
+.cache/
+*.launch
+*.project
+*.cproject
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.bak
+*~
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# ===== 大文件，不进仓库（放 Releases 或网盘）=====
+*.pdf
+*.step
+*.stp
+*.zip
+*.7z
+*.mp4
